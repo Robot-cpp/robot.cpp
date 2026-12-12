@@ -195,9 +195,9 @@ See robot_server/test/test_server_latency.sh for the benchmark.
 | starvla/oft@bridge (bf16*)  |             1098 |                305 |        — |        — |           — |   50 |               — |
 | starvla/groot@bridge        |                — |                  — |        — |        — |           — |   54 |               — |
 | starvla/pi_v3@bridge        |                — |                  — |        — |        — |           — |  112 |               — |
-| starvla/qwen25_oft@bridge   |                — |                  — |        — |        — |           — |   42 |               — |
-| starvla/qwen25_groot@bridge |                — |                  — |        — |        — |           — |   51 |               — |
-| starvla/qwen25_pi@bridge    |                — |                  — |        — |        — |           — |  101 |               — |
+| starvla/qwen25_oft@bridge (bf16*) |              905 |                287 |        — |        — |           — |   42 |               — |
+| starvla/qwen25_groot@bridge (bf16*) |             1160 |                310 |        — |        — |           — |   51 |               — |
+| starvla/qwen25_pi@bridge (bf16*) |             1280 |                405 |        — |        — |           — |  101 |               — |
 | starvla/qwen25_fast@bridge  |                — |                  — |        — |        — |           — |  386 |               — |
 
 > `bf16*`: on Mac, f16 results are used in place of bf16 because current Mac bf16 support is not ideal.
