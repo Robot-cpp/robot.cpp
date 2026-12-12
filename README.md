@@ -192,13 +192,13 @@ See robot_server/test/test_server_latency.sh for the benchmark.
 | pi0@libero (f32)            |             1839 |                710 |       83 |        — | OOM/offload |   71 |             956 |
 | pi0@libero (bf16*)          |             1954 |                635 |       57 |        — |         267 |   66 |             498 |
 | bitvla@libero (I2S)         |             1060 |                 —* |       17 |       39 |          87 |    — |               — |
-| starvla/oft@bridge (bf16*)  |             1098 |                305 |        — |        — |           — |   50 |               — |
-| starvla/groot@bridge        |                — |                  — |        — |        — |           — |   54 |               — |
-| starvla/pi_v3@bridge        |                — |                  — |        — |        — |           — |  112 |               — |
-| starvla/qwen25_oft@bridge (bf16*) |              905 |                287 |        — |        — |           — |   42 |               — |
-| starvla/qwen25_groot@bridge (bf16*) |             1160 |                310 |        — |        — |           — |   51 |               — |
-| starvla/qwen25_pi@bridge (bf16*) |             1280 |                405 |        — |        — |           — |  101 |               — |
-| starvla/qwen25_fast@bridge  |                — |                  — |        — |        — |           — |  386 |               — |
+| starvla/oft@bridge (bf16*)  |             1098 |                296 |        — |        — |           — |   50 |               — |
+| starvla/groot@bridge (bf16*) |             1330 |                330 |        — |        — |           — |   54 |               — |
+| starvla/pi_v3@bridge (bf16*) |             2466 |                440 |        — |        — |           — |  112 |               — |
+| starvla/qwen25_oft@bridge (bf16*) |              905 |                280 |        — |        — |           — |   42 |               — |
+| starvla/qwen25_groot@bridge (bf16*) |             1100 |                310 |        — |        — |           — |   51 |               — |
+| starvla/qwen25_pi@bridge (bf16*) |             1230 |                400 |        — |        — |           — |  101 |               — |
+| starvla/qwen25_fast@bridge (bf16*) |             2482 |               1561 |        — |        — |           — |  386 |               — |
 
 > `bf16*`: on Mac, f16 results are used in place of bf16 because current Mac bf16 support is not ideal.
 >
@@ -280,18 +280,26 @@ This section lists converted GGUF models that can be used directly with `model-s
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-oft-bridge-f16">starvla-qwen3-oft-bridge-f16</a></td>
     </tr>
     <tr>
-      <td>StarVLA Qwen3-VL GR00T</td>
-      <td>Bridge</td>
-      <td><a href="https://huggingface.co/StarVLA/Qwen3VL-GR00T-Bridge-RT-1">StarVLA/Qwen3VL-GR00T-Bridge-RT-1</a></td>
+      <td rowspan="2">StarVLA Qwen3-VL GR00T</td>
+      <td rowspan="2">Bridge</td>
+      <td rowspan="2"><a href="https://huggingface.co/StarVLA/Qwen3VL-GR00T-Bridge-RT-1">StarVLA/Qwen3VL-GR00T-Bridge-RT-1</a></td>
       <td>bf16 + f32 policy</td>
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-groot-bridge-bf16">starvla-qwen3-groot-bridge-bf16</a></td>
     </tr>
     <tr>
-      <td>StarVLA Qwen3-VL PI_v3</td>
-      <td>Bridge</td>
-      <td><a href="https://huggingface.co/StarVLA/Qwen3VL-PI_v3-Bridge-RT_1">StarVLA/Qwen3VL-PI_v3-Bridge-RT_1</a></td>
+      <td>f16 + f32 policy</td>
+      <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-groot-bridge-f16">starvla-qwen3-groot-bridge-f16</a></td>
+    </tr>
+    <tr>
+      <td rowspan="2">StarVLA Qwen3-VL PI_v3</td>
+      <td rowspan="2">Bridge</td>
+      <td rowspan="2"><a href="https://huggingface.co/StarVLA/Qwen3VL-PI_v3-Bridge-RT_1">StarVLA/Qwen3VL-PI_v3-Bridge-RT_1</a></td>
       <td>bf16 + f32 policy</td>
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-pi-v3-bridge-bf16">starvla-qwen3-pi-v3-bridge-bf16</a></td>
+    </tr>
+    <tr>
+      <td>f16 + f32 policy</td>
+      <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-pi-v3-bridge-f16">starvla-qwen3-pi-v3-bridge-f16</a></td>
     </tr>
     <tr>
       <td rowspan="2">StarVLA Qwen2.5-VL OFT</td>
@@ -327,11 +335,15 @@ This section lists converted GGUF models that can be used directly with `model-s
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-pi-bridge-f16">starvla-qwen25-pi-bridge-f16</a></td>
     </tr>
     <tr>
-      <td>StarVLA Qwen2.5-VL FAST</td>
-      <td>Bridge</td>
-      <td><a href="https://huggingface.co/StarVLA/Qwen-FAST-Bridge-RT-1">StarVLA/Qwen-FAST-Bridge-RT-1</a></td>
+      <td rowspan="2">StarVLA Qwen2.5-VL FAST</td>
+      <td rowspan="2">Bridge</td>
+      <td rowspan="2"><a href="https://huggingface.co/StarVLA/Qwen-FAST-Bridge-RT-1">StarVLA/Qwen-FAST-Bridge-RT-1</a></td>
       <td>bf16 + codec</td>
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-fast-bridge-bf16">starvla-qwen25-fast-bridge-bf16</a></td>
+    </tr>
+    <tr>
+      <td>f16 + codec</td>
+      <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-fast-bridge-f16">starvla-qwen25-fast-bridge-f16</a></td>
     </tr>
     <tr>
       <td>BitVLA</td>
