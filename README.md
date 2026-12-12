@@ -269,11 +269,15 @@ This section lists converted GGUF models that can be used directly with `model-s
       <td><a href="https://huggingface.co/robotcpp/pi0-libero-f32">pi0-libero-f32</a></td>
     </tr>
     <tr>
-      <td>StarVLA Qwen3-VL OFT</td>
-      <td>Bridge</td>
-      <td><a href="https://huggingface.co/StarVLA/Qwen3VL-OFT-Bridge-RT-1">StarVLA/Qwen3VL-OFT-Bridge-RT-1</a></td>
+      <td rowspan="2">StarVLA Qwen3-VL OFT</td>
+      <td rowspan="2">Bridge</td>
+      <td rowspan="2"><a href="https://huggingface.co/StarVLA/Qwen3VL-OFT-Bridge-RT-1">StarVLA/Qwen3VL-OFT-Bridge-RT-1</a></td>
       <td>bf16 + f32 policy</td>
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-oft-bridge-bf16">starvla-qwen3-oft-bridge-bf16</a></td>
+    </tr>
+    <tr>
+      <td>f16 + f32 policy</td>
+      <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-oft-bridge-f16">starvla-qwen3-oft-bridge-f16</a></td>
     </tr>
     <tr>
       <td>StarVLA Qwen3-VL GR00T</td>
@@ -290,25 +294,37 @@ This section lists converted GGUF models that can be used directly with `model-s
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen3-pi-v3-bridge-bf16">starvla-qwen3-pi-v3-bridge-bf16</a></td>
     </tr>
     <tr>
-      <td>StarVLA Qwen2.5-VL OFT</td>
-      <td>Bridge</td>
-      <td><a href="https://huggingface.co/StarVLA/Qwen-OFT-Bridge-RT-1">StarVLA/Qwen-OFT-Bridge-RT-1</a></td>
+      <td rowspan="2">StarVLA Qwen2.5-VL OFT</td>
+      <td rowspan="2">Bridge</td>
+      <td rowspan="2"><a href="https://huggingface.co/StarVLA/Qwen-OFT-Bridge-RT-1">StarVLA/Qwen-OFT-Bridge-RT-1</a></td>
       <td>bf16 + f32 policy</td>
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-oft-bridge-bf16">starvla-qwen25-oft-bridge-bf16</a></td>
     </tr>
     <tr>
-      <td>StarVLA Qwen2.5-VL GR00T</td>
-      <td>Bridge</td>
-      <td><a href="https://huggingface.co/StarVLA/Qwen-GR00T-Bridge-RT-1">StarVLA/Qwen-GR00T-Bridge-RT-1</a></td>
+      <td>f16 + f32 policy</td>
+      <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-oft-bridge-f16">starvla-qwen25-oft-bridge-f16</a></td>
+    </tr>
+    <tr>
+      <td rowspan="2">StarVLA Qwen2.5-VL GR00T</td>
+      <td rowspan="2">Bridge</td>
+      <td rowspan="2"><a href="https://huggingface.co/StarVLA/Qwen-GR00T-Bridge-RT-1">StarVLA/Qwen-GR00T-Bridge-RT-1</a></td>
       <td>bf16 + f32 policy</td>
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-groot-bridge-bf16">starvla-qwen25-groot-bridge-bf16</a></td>
     </tr>
     <tr>
-      <td>StarVLA Qwen2.5-VL PI</td>
-      <td>Bridge</td>
-      <td><a href="https://huggingface.co/StarVLA/Qwen-PI-Bridge-RT-1">StarVLA/Qwen-PI-Bridge-RT-1</a></td>
+      <td>f16 + f32 policy</td>
+      <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-groot-bridge-f16">starvla-qwen25-groot-bridge-f16</a></td>
+    </tr>
+    <tr>
+      <td rowspan="2">StarVLA Qwen2.5-VL PI</td>
+      <td rowspan="2">Bridge</td>
+      <td rowspan="2"><a href="https://huggingface.co/StarVLA/Qwen-PI-Bridge-RT-1">StarVLA/Qwen-PI-Bridge-RT-1</a></td>
       <td>bf16 + f32 policy</td>
       <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-pi-bridge-bf16">starvla-qwen25-pi-bridge-bf16</a></td>
+    </tr>
+    <tr>
+      <td>f16 + f32 policy</td>
+      <td><a href="https://huggingface.co/robotcpp/starvla-qwen25-pi-bridge-f16">starvla-qwen25-pi-bridge-f16</a></td>
     </tr>
     <tr>
       <td>StarVLA Qwen2.5-VL FAST</td>
